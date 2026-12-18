@@ -1,0 +1,3 @@
+- insert:
+    - id: ai-vibe-todo-tracker
+      name: '@local/ai-vibe-todo-tracker'
